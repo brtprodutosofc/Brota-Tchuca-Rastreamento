@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Bloqueia zoom na viewport em dispositivos móveis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>brtprodutos — Rastreamento</title>
+  <!-- Favicon (ícone da aba do navegador) -->
+  <link rel="icon" type="image/jpeg" href="https://raw.githubusercontent.com/brtprodutosofc/Brt-Produtos/refs/heads/main/CAPA%20BROTA%20TCHUCA%202.0%20(1).jpg" />
+  <!-- Carrega a fonte padrão Poppins do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <!-- Ícones do Google (Material Symbols Outlined) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+  <!-- Ícones do Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="conteudo-principal">
+    <section class="container-rastreio">
+
+      <!-- Cabeçalho com Logo Centralizada -->
+      <header class="cabecalho-logo">
+        <div class="moldura-logo">
+          <img
+            src="https://raw.githubusercontent.com/brtprodutosofc/Brt-Produtos/refs/heads/main/CAPA%20BROTA%20TCHUCA%202.0%20(1).jpg"
+            alt="Logo Brota Tchuca Oficial"
+            class="imagem-logo"
+          />
+        </div>
+        <h1 class="titulo-pagina">Rastreamento de Pedido</h1>
+        <p class="subtitulo-pagina">Digite o código do seu pedido abaixo para acompanhar a entrega</p>
+      </header>
+
+      <!-- Campo de Busca -->
+      <form id="form-rastreio" class="area-busca" autocomplete="off">
+        <div class="caixa-input">
+          <i class="bi bi-box-seam icone-input"></i>
+          <input
+            type="text"
+            id="input-codigo"
+            class="campo-codigo"
+            placeholder="Ex: BRT0000000"
+            spellcheck="false"
+            aria-label="Código do pedido"
+          />
+          <button type="button" id="btn-limpar" class="btn-limpar oculto" aria-label="Limpar código">
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+        <button type="submit" class="btn-rastrear">
+          <span>Rastrear</span>
+          <i class="bi bi-arrow-right"></i>
+        </button>
+      </form>
+
+      <!-- Mensagem de Erro (Pedido não encontrado) -->
+      <div id="box-erro" class="card-erro oculto" role="alert">
+        <div class="icone-erro">
+          <i class="bi bi-exclamation-circle"></i>
+        </div>
+        <div class="texto-erro">
+          <strong>Produto não encontrado</strong>
+          <span>Verifique se o código foi digitado exatamente como enviado para você.</span>
+        </div>
+      </div>
+
+      <!-- Resultado do Rastreamento (Animação suave ao aparecer) -->
+      <div id="box-resultado" class="card-resultado oculto">
+        <!-- Status Principal Atual -->
+        <div class="status-atual-header">
+          <div class="badge-codigo">
+            <i class="bi bi-upc-scan"></i>
+            <span id="res-codigo"></span>
+          </div>
+          <span class="tag-status" id="res-tag"></span>
+        </div>
+
+        <div class="status-destaque">
+          <div class="icone-status-principal">
+            <span class="material-symbols-outlined">local_shipping</span>
+          </div>
+          <div class="info-status-principal">
+            <h2 id="res-titulo-status"></h2>
+            <p class="horario-status" id="res-horario"></p>
+            <p class="descricao-status" id="res-descricao"></p>
+          </div>
+        </div>
+
+        <div class="divisor"></div>
+
+        <!-- Linha do Tempo / Percursos -->
+        <div class="secao-percurso">
+          <h3 class="titulo-percurso">Percurso da Entrega</h3>
+          <ul id="lista-percurso" class="timeline">
+            <!-- Etapas inseridas dinamicamente pelo JavaScript -->
+          </ul>
+        </div>
+
+        <div class="divisor"></div>
+
+        <!-- Endereço de Entrega -->
+        <div class="box-info-extra">
+          <div class="cabecalho-info-extra">
+            <i class="bi bi-geo-alt"></i>
+            <span>Endereço de Entrega</span>
+          </div>
+          <div class="conteudo-endereco">
+            <strong id="res-destinatario" class="nome-destinatario"></strong>
+            <p id="res-rua" class="linha-endereco"></p>
+            <p id="res-cidade-estado" class="linha-endereco"></p>
+            <p id="res-cep" class="cep-endereco"></p>
+          </div>
+        </div>
+
+        <!-- Previsão de Entrega -->
+        <div class="box-previsao">
+          <div class="icone-previsao">
+            <i class="bi bi-calendar-check"></i>
+          </div>
+          <div class="texto-previsao">
+            <span class="label-previsao">Previsão de Entrega</span>
+            <strong id="res-previsao" class="data-previsao"></strong>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
