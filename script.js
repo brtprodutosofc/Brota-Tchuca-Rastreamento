@@ -1,4 +1,22 @@
 // =========================================================================
+// 🎨 LISTA DE ÍCONES (MATERIAL SYMBOLS OUTLINED) PARA CADA ETAPA
+// =========================================================================
+// • Pedido Confirmado:        "check_circle"            (check no círculo)
+//   Alternativas:             "task_alt" | "receipt_long"
+//
+// • Em produção:              "precision_manufacturing" (engrenagem/produção)
+//   Alternativas:             "inventory_2" | "build"
+//
+// • Enviado / Em trânsito:    "local_shipping"          (caminhão)
+//   Alternativas:             "flight_takeoff" | "move_to_inbox"
+//
+// • Saiu para entrega (Rota): "two_wheeler"             (moto de entrega)
+//   Alternativas:             "delivery_dining" | "directions_car" | "local_shipping"
+//
+// • Pedido Entregue:          "verified"                (selo confirmado)
+//   Alternativas:             "package_2" | "home" | "done_all"
+
+// =========================================================================
 // 📦 PEDIDOS CADASTRADOS (ÁREA DE EDIÇÃO MANUAL)
 // =========================================================================
 // • Para atualizar um pedido: mude o estado das etapas ("concluido", "atual",
@@ -10,11 +28,11 @@
 const PEDIDOS_CADASTRADOS = {
   // --- PEDIDO 1: ADESIVOS ---
   "BRT0000729": {
-    tag: "Em trânsito",
-    icone: "local_shipping",
-    tituloStatus: "Enviado",
-    horario: "10/12/2026 • 18:05",
-    descricao: "Seu pedido de adesivos já foi despachado pela equipe Brota Tchuca e está seguindo para o destino.",
+    tag: "Rota de entrega",
+    icone: "two_wheeler", // Troque por "local_shipping", "delivery_dining", "verified" etc.
+    tituloStatus: "Saiu para entrega",
+    horario: "17/12/2026 • 11:52",
+    descricao: "Seu pedido já está a caminho! Em breve, ele chegará até você.",
     endereco: {
       nome: "Igor Hawerroth",
       rua: "Vargem do Cedro, Nº 00",
@@ -36,15 +54,15 @@ const PEDIDOS_CADASTRADOS = {
         info: "Seus adesivos foram enviados para produção e preparação."
       },
       {
-        estado: "atual",
+        estado: "concluido",
         titulo: "Enviado / Em trânsito",
         horario: "10/12/2026 • 18:05",
         info: "Objeto postado e em deslocamento para a cidade de destino."
       },
       {
-        estado: "pendente",
+        estado: "atual",
         titulo: "Saiu para entrega",
-        horario: "Aguardando",
+        horario: "17/12/2026 • 11:52",
         info: "O entregador sairá com o seu pacote em breve."
       },
       {
@@ -59,7 +77,7 @@ const PEDIDOS_CADASTRADOS = {
   // --- PEDIDO 2: CAMISA ---
   "BRT0000194": {
     tag: "Em produção",
-    icone: "precision_manufacturing",
+    icone: "precision_manufacturing", // Troque conforme a lista no topo
     tituloStatus: "Em produção",
     horario: "09/12/2026 • 12:06",
     descricao: "Sua camisa está em produção e preparação pela equipe Brota Tchuca.",
