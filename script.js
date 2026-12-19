@@ -76,11 +76,11 @@ const PEDIDOS_CADASTRADOS = {
 
   // --- PEDIDO 2: CAMISA ---
   "BRT0000194": {
-    tag: "Em produção",
-    icone: "precision_manufacturing", // Troque conforme a lista no topo
-    tituloStatus: "Em produção",
-    horario: "09/12/2026 • 12:06",
-    descricao: "Sua camisa está em produção e preparação pela equipe Brota Tchuca.",
+    tag: "Enviado",
+    icone: "local_shipping", // Troque conforme a lista no topo
+    tituloStatus: "Enviado",
+    horario: "18/12/2026 • 13:12",
+    descricao: "Seu pedido das camisetas já foi despachado pela equipe Brota Tchuca e está a caminho do endereço informado.",
     endereco: {
       nome: "Igor Hawerroth",
       rua: "Vargem do Cedro, Nº 00",
@@ -96,15 +96,15 @@ const PEDIDOS_CADASTRADOS = {
         info: "Pagamento aprovado e pedido registrado."
       },
       {
-        estado: "atual",
+        estado: "concluido",
         titulo: "Em produção",
         horario: "09/12/2026 • 12:06",
         info: "Camisa em fase de produção e acabamento."
       },
       {
-        estado: "pendente",
+        estado: "atual",
         titulo: "Enviado / Em trânsito",
-        horario: "Aguardando",
+        horario: "18/12/2026 • 13:12",
         info: "Aguardando postagem para transporte."
       },
       {
