@@ -26,13 +26,13 @@
 //   separando por vírgula.
 
 const PEDIDOS_CADASTRADOS = {
-  // --- PEDIDO 1: ADESIVOS ---
-  "BRT0000729": {
-    tag: "Rota de entrega",
-    icone: "two_wheeler", // Troque por "local_shipping", "delivery_dining", "verified" etc.
-    tituloStatus: "Saiu para entrega",
-    horario: "17/12/2026 • 11:52",
-    descricao: "Seu pedido já está a caminho! Em breve, ele chegará até você.",
+  // --- PEDIDO 1: ADESIVOS —— ENTREGUES 👊 ---
+  "BRT729": {
+    tag: "Entregue",
+    icone: "verified", // Troque por "local_shipping", "delivery_dining", "verified" etc.
+    tituloStatus: "Entregue",
+    horario: "20/12/2026 • 22:40",
+    descricao: "Seu pedido foi entregue com sucesso! A equipe Brota Tchuca agradece pela confiança e preferência. Esperamos que aproveite sua compra!",
     endereco: {
       nome: "Igor Hawerroth",
       rua: "Vargem do Cedro, Nº 00",
@@ -60,15 +60,15 @@ const PEDIDOS_CADASTRADOS = {
         info: "Objeto postado e em deslocamento para a cidade de destino."
       },
       {
-        estado: "atual",
+        estado: "concluido",
         titulo: "Saiu para entrega",
         horario: "17/12/2026 • 11:52",
         info: "O entregador sairá com o seu pacote em breve."
       },
       {
-        estado: "pendente",
+        estado: "concluido",
         titulo: "Pedido Entregue",
-        horario: "Aguardando",
+        horario: "20/12/2026 • 22:40",
         info: "Entrega concluída ao destinatário."
       }
     ]
